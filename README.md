@@ -56,4 +56,6 @@ To uninstall, close the game and remove the `Silent Assassin - Quiet Kills` fold
 
 Идея / Inspiration — [Silent Assassin by DrTachyon](https://pdmods-arc.berigora.net/paydaymods.com/mods/304/silentassassin.html). Отдельная реализация / Independent implementation.
 
+Мод разработан с помощью ИИ. Обложка сгенерирована ИИ. / Developed with AI assistance. AI-generated cover art.
+
 [Поддержать автора на Boosty / Support on Boosty](https://boosty.to/budok/donate)
