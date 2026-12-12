@@ -4,7 +4,7 @@
 
 [Скачать ZIP / Download ZIP](https://github.com/budok42/payday-2-quiet-kills-silent-assasin/releases/download/v1.2/Quiet-Kills-v1.2.zip) · [English](#english) · [Boosty](https://boosty.to/budok/donate)
 
-![Quiet Kills — пейджер на стойке банка](quiet-kills.png)
+![Quiet Kills — охранник у банковского хранилища и перечёркнутый пейджер](quiet-kills-screenshot.png)
 
 ## Русский
 
@@ -56,6 +56,6 @@ To uninstall, close the game and remove the `Silent Assassin - Quiet Kills` fold
 
 Идея / Inspiration — [Silent Assassin by DrTachyon](https://pdmods-arc.berigora.net/paydaymods.com/mods/304/silentassassin.html). Отдельная реализация / Independent implementation.
 
-Мод разработан с помощью ИИ. Обложка сгенерирована ИИ. / Developed with AI assistance. AI-generated cover art.
+Мод разработан с помощью ИИ. Для обложки я обработал свой скриншот из PAYDAY 2 с помощью ИИ. / Developed with AI assistance. The cover is an AI-assisted edit of my own PAYDAY 2 screenshot.
 
 [Поддержать автора на Boosty / Support on Boosty](https://boosty.to/budok/donate)
