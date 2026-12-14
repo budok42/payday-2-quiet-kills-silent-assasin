@@ -8,6 +8,7 @@ if not Network:is_server() then
     return
 end
 
-Global.silent_assassin_quiet_kills_disabled = not Global.silent_assassin_quiet_kills_disabled
-local status = Global.silent_assassin_quiet_kills_disabled and "OFF" or "ON"
+local enabled = not Global.silent_assassin_quiet_kills_enabled
+Global.silent_assassin_quiet_kills_enabled = enabled
+local status = enabled and "ON" or "OFF"
 hud:show_hint({text = "Silent Assassin - " .. status, time = 1.5})

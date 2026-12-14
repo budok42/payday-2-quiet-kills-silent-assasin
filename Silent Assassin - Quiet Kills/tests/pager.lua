@@ -21,13 +21,6 @@ local function pager_after_death(host, stealth, cool, pager_started, has_pager)
     return CopBrain.clbk_death({_unit = unit, is_pager_started = constant(pager_started)})
 end
 
-assert(pager_after_death(true, true, true, false, true) == false, "quiet guard starts a pager")
-assert(pager_after_death(true, true, false, false, true) == true, "alerted guard loses pager")
-assert(pager_after_death(true, false, true, false, true) == true, "effect outside stealth")
-assert(pager_after_death(false, true, true, false, true) == true, "effect on client")
-assert(pager_after_death(true, true, true, true, true) == true, "active pager is changed")
-assert(pager_after_death(true, true, true, false, false) == false, "pager added to another unit")
-
 local function toggle(host, expected)
     Network = {is_server = constant(host)}
     local hint
@@ -36,9 +29,19 @@ local function toggle(host, expected)
     assert(hint == "Silent Assassin - " .. expected)
 end
 
-toggle(true, "OFF")
-assert(pager_after_death(true, true, true, false, true) == true)
+assert(pager_after_death(true, true, true, false, true) == true, "pager is suppressed at startup")
 toggle(false, "HOST ONLY")
+assert(pager_after_death(true, true, true, false, true) == true, "client can enable the rule")
+toggle(true, "ON")
+assert(pager_after_death(true, true, true, false, true) == false, "quiet guard starts a pager")
+assert(pager_after_death(true, true, false, false, true) == true, "alerted guard loses pager")
+assert(pager_after_death(true, false, true, false, true) == true, "effect outside stealth")
+assert(pager_after_death(false, true, true, false, true) == true, "effect on client")
+assert(pager_after_death(true, true, true, true, true) == true, "active pager is changed")
+assert(pager_after_death(true, true, true, false, false) == false, "pager added to another unit")
+toggle(false, "HOST ONLY")
+assert(pager_after_death(true, true, true, false, true) == false, "client can disable the rule")
+toggle(true, "OFF")
 assert(pager_after_death(true, true, true, false, true) == true)
 toggle(true, "ON")
 assert(pager_after_death(true, true, true, false, true) == false)

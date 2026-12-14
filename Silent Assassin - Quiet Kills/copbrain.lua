@@ -1,5 +1,5 @@
 Hooks:PreHook(CopBrain, "clbk_death", "SilentAssassinQuietKills", function(brain)
-    if Global.silent_assassin_quiet_kills_disabled or not Network:is_server() or not managers.groupai:state():whisper_mode() then
+    if not Global.silent_assassin_quiet_kills_enabled or not Network:is_server() or not managers.groupai:state():whisper_mode() then
         return
     end
 
